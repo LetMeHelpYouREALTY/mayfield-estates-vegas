@@ -29,7 +29,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const priority = isHome ? 1 : isKeyPage ? 0.9 : route === '/blog' ? 0.7 : isNeighborhood ? 0.85 : 0.8;
     return {
       url: `${baseUrl}${route}`,
-      lastModified: new Date().toISOString(),
       changeFrequency: isNeighborhood ? 'weekly' as const : route === '/blog' ? 'daily' as const : 'weekly' as const,
       priority,
     };
