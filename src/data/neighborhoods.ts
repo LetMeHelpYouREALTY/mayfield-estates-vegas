@@ -7,9 +7,8 @@ interface NeighborhoodInfo {
   daysOnMarket: number;
   pricePerSqFt: number;
   inventory: number;
-  schoolRating: number;
   recentTransactions: number;
-  expertQuote: string;
+  expertQuote?: string;
   pricePoint: string;
   propertyTypes: string[];
   lifestyles: string[];
@@ -28,7 +27,6 @@ export const neighborhoodData: Record<string, NeighborhoodInfo> = {
     daysOnMarket: 15,
     pricePerSqFt: 325,
     inventory: 145,
-    schoolRating: 4.8,
     recentTransactions: 37,
     expertQuote:
       "Summerlin is a large master-planned area with varied HOA rules and price points. I track active listings and closed sales by village so buyers and sellers can compare dues, amenities, and commute routes before they commit.",
@@ -57,9 +55,7 @@ export const neighborhoodData: Record<string, NeighborhoodInfo> = {
     daysOnMarket: 12,
     pricePerSqFt: 225,
     inventory: 28,
-    schoolRating: 4.2,
     recentTransactions: 24,
-    expertQuote: "Charleston Heights offers what many Vegas buyers crave: established homes with character, reasonable prices, and often—the holy grail—no HOA restrictions. I've helped dozens of clients discover the hidden gems on those quiet cul-de-sacs.",
     pricePoint: "mid",
     propertyTypes: ["single"],
     lifestyles: ["family", "investment"],
@@ -78,15 +74,13 @@ export const neighborhoodData: Record<string, NeighborhoodInfo> = {
   greenValley: {
     name: "Green Valley",
     path: "M100,400 L300,400 L300,550 C200,600 100,550 100,400 Z",
-    overview: "Established master-planned community known for its schools and amenities",
+    overview: "Master-planned community built from the 1970s on, with mature landscaping and amenities",
     medianPrice: 650000,
     priceChange: 10.2,
     daysOnMarket: 18,
     pricePerSqFt: 275,
     inventory: 85,
-    schoolRating: 4.6,
     recentTransactions: 29,
-    expertQuote: "Green Valley represents the sweet spot of Vegas living—established enough to have mature landscaping and proven value, yet constantly reinventing itself with new amenities and improvements.",
     pricePoint: "mid",
     propertyTypes: ["single", "townhome"],
     lifestyles: ["family", "luxury"],
@@ -112,9 +106,7 @@ export const neighborhoodData: Record<string, NeighborhoodInfo> = {
     daysOnMarket: 45,
     pricePerSqFt: 650,
     inventory: 92,
-    schoolRating: 4.0,
     recentTransactions: 18,
-    expertQuote: "The Strip isn't just about casinos—it's about living in the epicenter of luxury and entertainment. The high-rise market here offers some of the most spectacular views and amenities in the entire valley.",
     pricePoint: "ultra",
     propertyTypes: ["condo", "luxury"],
     lifestyles: ["luxury"],
@@ -126,7 +118,7 @@ export const neighborhoodData: Record<string, NeighborhoodInfo> = {
     challenges: [
       "Premium pricing",
       "Tourist traffic",
-      "Limited family appeal"
+      "Mostly condo floor plans"
     ]
   }
 }; 

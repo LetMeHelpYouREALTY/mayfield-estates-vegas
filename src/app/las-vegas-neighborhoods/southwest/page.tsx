@@ -130,7 +130,7 @@ export default function SouthwestPage() {
                   <p className="text-lg text-gray-700 mb-4">
                     The area is home to several prestigious master-planned communities including Mountain&apos;s Edge, 
                     Providence, and Rhodes Ranch, each offering unique lifestyles and world-class amenities. 
-                    Southwest Las Vegas attracts families and professionals seeking newer construction, modern 
+                    Southwest Las Vegas attracts buyers seeking newer construction, modern 
                     floor plans, and community amenities.
                   </p>
                   <p className="text-lg text-gray-700">

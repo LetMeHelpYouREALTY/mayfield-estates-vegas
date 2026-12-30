@@ -53,7 +53,7 @@ export default function BuyersPage() {
 
           <h1 className="text-3xl font-bold text-gray-900 mb-4">Buy a Home in Las Vegas &amp; Mayfield Estates</h1>
           <p className="text-lg text-gray-700 mb-8">
-            Whether you&apos;re looking for a luxury home in <Link href="/las-vegas-neighborhoods/mayfield-estates" className="text-blue-600 hover:underline">Mayfield Estates</Link>, a family neighborhood in Summerlin or Green Valley, or an investment in Henderson or North Las Vegas, Dr. Jan Duffy provides expert buyer representation across the Las Vegas valley. Use the tools and links below to search listings, explore neighborhoods, and get in touch.
+            Whether you&apos;re looking for a luxury home in <Link href="/las-vegas-neighborhoods/mayfield-estates" className="text-blue-600 hover:underline">Mayfield Estates</Link>, a home near parks and trails in Summerlin or Green Valley, or an investment in Henderson or North Las Vegas, Dr. Jan Duffy provides expert buyer representation across the Las Vegas valley. Use the tools and links below to search listings, explore neighborhoods, and get in touch.
           </p>
 
           <section className="mb-10">

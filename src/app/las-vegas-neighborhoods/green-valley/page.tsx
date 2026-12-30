@@ -7,8 +7,8 @@ import Footer from '@/components/Footer';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = {
-  title: 'Green Valley Las Vegas | Family Community Real Estate Guide',
-  description: 'Explore Green Valley, Las Vegas established family community. Learn about affordable homes, nearby public schools, parks, and convenient location. Expert real estate insights from Dr. Jan Duffy.',
+  title: 'Green Valley Las Vegas | Parks, Mature Landscaping | Real Estate Guide',
+  description: 'Explore Green Valley in Henderson, built from the 1970s on with mature landscaping. Learn about affordable homes, nearby public schools, parks, and convenient location. Expert real estate insights from Dr. Jan Duffy.',
   openGraph: {
     title: 'Green Valley Las Vegas | Community',
     description: 'Discover Green Valley, a perfect blend of older neighborhoods, nearby public schools, and convenient amenities.',
@@ -20,7 +20,7 @@ export default function GreenValleyPage() {
     "@context": "https://schema.org",
     "@type": "Place",
     "name": "Green Valley",
-    "description": "Established family community in Henderson, Nevada",
+    "description": "Master-planned community in Henderson, Nevada, built from the 1970s on",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Green Valley",
@@ -64,7 +64,7 @@ export default function GreenValleyPage() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "What is Green Valley known for?", "acceptedAnswer": { "@type": "Answer", "text": "Green Valley is an established family community in Henderson with nearby public schools, 30+ parks, tree-lined streets, and affordable housing." } },
+      { "@type": "Question", "name": "What is Green Valley known for?", "acceptedAnswer": { "@type": "Answer", "text": "Green Valley is a Henderson master-planned community built from the 1970s on, with mature landscaping, 30+ parks, tree-lined streets, and nearby public schools." } },
       { "@type": "Question", "name": "How much do homes cost in Green Valley?", "acceptedAnswer": { "@type": "Answer", "text": "Average home prices in Green Valley are around $450K+. For a custom CMA, request one on our CMA page or contact Dr. Jan Duffy." } },
       { "@type": "Question", "name": "Which schools serve Green Valley?", "acceptedAnswer": { "@type": "Answer", "text": "Green Valley is served by Clark County School District schools. Check CCSD and state data for current ratings." } },
       { "@type": "Question", "name": "How do I get a home value in Green Valley?", "acceptedAnswer": { "@type": "Answer", "text": "Use our Home Value or What's Your Home Worth? tools for an estimate. For a custom CMA, request a CMA or contact Dr. Jan Duffy." } },
@@ -107,7 +107,7 @@ export default function GreenValleyPage() {
                   Green Valley Las Vegas
                 </h1>
                 <p className="text-xl md:text-2xl text-blue-100">
-                  Established Family Community
+                  Mature Landscaping, 30+ Parks
                 </p>
               </div>
             </div>
@@ -124,8 +124,7 @@ export default function GreenValleyPage() {
                   <p className="text-lg text-gray-700 mb-4">
                     Green Valley is an older community in Henderson, Nevada, offering an ideal 
                     blend of community amenities, nearby schools, and affordable housing. Developed 
-                    primarily in the 1980s and 1990s, Green Valley has matured into one of Las Vegas most 
-                    desirable residential areas.
+                    primarily in the 1980s and 1990s, Green Valley has mature landscaping throughout.
                   </p>
                   <p className="text-lg text-gray-700 mb-4">
                     The community spans approximately 25 square miles and is known for its tree-lined streets, 
@@ -134,8 +133,7 @@ export default function GreenValleyPage() {
                   </p>
                   <p className="text-lg text-gray-700">
                     Green Valley&apos;s strategic location provides easy access to Las Vegas Strip, McCarran 
-                    International Airport, and downtown Henderson, making it an ideal choice for families 
-                    and professionals alike.
+                    International Airport, and downtown Henderson, for daily commutes.
                   </p>
                 </div>
                 <div className="relative h-96 rounded-xl overflow-hidden shadow-xl">
@@ -156,7 +154,7 @@ export default function GreenValleyPage() {
               <h2 className="text-3xl font-bold text-center mb-12">
                 Green Valley by the Numbers
               </h2>
-              <div className="grid md:grid-cols-4 gap-8">
+              <div className="grid md:grid-cols-3 gap-8">
                 <div className="bg-white p-8 rounded-xl shadow-lg text-center">
                   <div className="text-4xl font-bold text-blue-600 mb-2">$450K+</div>
                   <div className="text-gray-700">Average Home Price</div>
@@ -168,10 +166,6 @@ export default function GreenValleyPage() {
                 <div className="bg-white p-8 rounded-xl shadow-lg text-center">
                   <div className="text-4xl font-bold text-blue-600 mb-2">30+</div>
                   <div className="text-gray-700">Parks</div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg text-center">
-                  <div className="text-4xl font-bold text-blue-600 mb-2">A+</div>
-                  <div className="text-gray-700">School Rating</div>
                 </div>
               </div>
             </div>
@@ -207,7 +201,7 @@ export default function GreenValleyPage() {
               <dl className="space-y-4 max-w-3xl mx-auto">
                 <div className="bg-white rounded-lg border border-gray-200 p-5 shadow-sm">
                   <dt className="text-lg font-semibold text-gray-900 mb-2">What is Green Valley known for?</dt>
-                  <dd className="text-gray-700">Green Valley is an established family community in Henderson with nearby public schools, 30+ parks, tree-lined streets, and affordable housing. See our <Link href="/las-vegas-neighborhoods" className="text-blue-600 hover:underline">Las Vegas Neighborhoods</Link> page for more areas.</dd>
+                  <dd className="text-gray-700">Green Valley is a Henderson master-planned community built from the 1970s on, with mature landscaping, 30+ parks, tree-lined streets, and nearby public schools. See our <Link href="/las-vegas-neighborhoods" className="text-blue-600 hover:underline">Las Vegas Neighborhoods</Link> page for more areas.</dd>
                 </div>
                 <div className="bg-white rounded-lg border border-gray-200 p-5 shadow-sm">
                   <dt className="text-lg font-semibold text-gray-900 mb-2">How much do homes cost in Green Valley?</dt>
@@ -215,7 +209,7 @@ export default function GreenValleyPage() {
                 </div>
                 <div className="bg-white rounded-lg border border-gray-200 p-5 shadow-sm">
                   <dt className="text-lg font-semibold text-gray-900 mb-2">Are there nearby public schools in Green Valley?</dt>
-                  <dd className="text-gray-700">Yes. Green Valley is served by top-rated Clark County School District schools and is popular with families. See our <Link href="/buyers" className="text-blue-600 hover:underline">Buyers</Link> page for more.</dd>
+                  <dd className="text-gray-700">Yes. Green Valley is served by Clark County School District schools; check zoning with CCSD. See our <Link href="/buyers" className="text-blue-600 hover:underline">Buyers</Link> page for more.</dd>
                 </div>
                 <div className="bg-white rounded-lg border border-gray-200 p-5 shadow-sm">
                   <dt className="text-lg font-semibold text-gray-900 mb-2">How do I get a home value in Green Valley?</dt>

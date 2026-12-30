@@ -41,7 +41,7 @@ const neighborhoods = [
   {
     id: 'green-valley',
     name: 'Green Valley',
-    subtitle: 'Established Family Community',
+    subtitle: 'Built From the 1970s On, Mature Landscaping',
     description: 'Green Valley offers a perfect blend of older neighborhoods, nearby public schools, and convenient access to shopping and dining.',
     image: '/images/properties/property-2.jpg',
     stats: [
@@ -81,17 +81,15 @@ const neighborhoods = [
   {
     id: 'henderson',
     name: 'Henderson',
-    subtitle: 'Safe, Growing City',
+    subtitle: 'Nevada\'s Second-Largest City',
     description: 'Henderson is Nevada\'s second-largest city, known for its parks, master-planned communities, and Lake Las Vegas.',
     image: '/images/amenities/amenities001-027-019-4200x2800.jpg',
     stats: [
       { label: 'Average Home Price', value: '$475,000+' },
       { label: 'Population', value: '320,000+' },
-      { label: 'Safety Rating', value: '#2 in Nevada' },
     ],
     highlights: [
       'Award-winning parks',
-      'Top safety rating',
       'Lake Las Vegas',
       'Corporate headquarters',
       'Strong job market',
@@ -146,7 +144,7 @@ export default function LasVegasNeighborhoodsPage() {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     mainEntity: [
-      { '@type': 'Question', name: 'Which Las Vegas neighborhood is best for families?', acceptedAnswer: { '@type': 'Answer', text: 'Green Valley and Henderson are popular for families due to schools, parks, and safety. Summerlin also offers nearby public schools and master-planned amenities.' } },
+      { '@type': 'Question', name: 'Which Las Vegas neighborhoods have the most parks?', acceptedAnswer: { '@type': 'Answer', text: 'Summerlin has 150+ parks and trails, Henderson has 50+ parks, and Green Valley has 30+ parks. Check school zoning for any address with CCSD.' } },
       { '@type': 'Question', name: 'Where are the luxury and gated communities?', acceptedAnswer: { '@type': 'Answer', text: 'Mayfield Estates is an exclusive gated community with luxury estates. Summerlin offers master-planned luxury living.' } },
       { '@type': 'Question', name: 'How do I get a home value in a specific neighborhood?', acceptedAnswer: { '@type': 'Answer', text: 'Use our Home Value or What\'s Your Home Worth? tools for an estimate. For a custom CMA tailored to your address and neighborhood, request a CMA or contact Dr. Jan Duffy.' } },
       { '@type': 'Question', name: 'Who can help me buy or sell in these neighborhoods?', acceptedAnswer: { '@type': 'Answer', text: 'Dr. Jan Duffy, REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, specializes in Mayfield Estates and Las Vegas luxury real estate.' } },
@@ -233,7 +231,7 @@ export default function LasVegasNeighborhoodsPage() {
                   Find Your Perfect Las Vegas Neighborhood
                 </h2>
                 <p className="text-lg text-gray-700 mb-6">
-                  Las Vegas offers diverse neighborhoods to match every lifestyle and budget. From master-planned communities in <Link href="/las-vegas-neighborhoods/summerlin" className="text-blue-600 hover:underline">Summerlin</Link> to established family areas in <Link href="/las-vegas-neighborhoods/green-valley" className="text-blue-600 hover:underline">Green Valley</Link>,
+                  Las Vegas offers diverse neighborhoods to match every lifestyle and budget. From master-planned communities in <Link href="/las-vegas-neighborhoods/summerlin" className="text-blue-600 hover:underline">Summerlin</Link> to Green Valley, built from the 1970s on with mature landscaping, in <Link href="/las-vegas-neighborhoods/green-valley" className="text-blue-600 hover:underline">Green Valley</Link>,
                   each neighborhood has its unique character, amenities, and advantages.
                 </p>
                 <p className="text-lg text-gray-700 mb-6">
@@ -253,7 +251,7 @@ export default function LasVegasNeighborhoodsPage() {
                 </p>
                 <h3 className="text-lg font-semibold text-gray-900 mt-6 mb-2">Affordable</h3>
                 <p className="text-gray-700 mb-4">
-                  <Link href="/las-vegas-neighborhoods/green-valley" className="text-blue-600 hover:underline">Green Valley</Link> and <Link href="/las-vegas-neighborhoods/henderson" className="text-blue-600 hover:underline">Henderson</Link> are known for schools, parks, and safety. <Link href="/las-vegas-neighborhoods/north-las-vegas" className="text-blue-600 hover:underline">North Las Vegas</Link> and <Link href="/las-vegas-neighborhoods/southwest" className="text-blue-600 hover:underline">Southwest Las Vegas</Link> offer strong value and growth. Read our <Link href="/buyers" className="text-blue-600 hover:underline">Buyers</Link> and <Link href="/sellers" className="text-blue-600 hover:underline">Sellers</Link> pages for strategy, or <Link href="/about" className="text-blue-600 hover:underline">About</Link> and <Link href="/faq" className="text-blue-600 hover:underline">FAQ</Link> for more on working with Dr. Jan Duffy.
+                  <Link href="/las-vegas-neighborhoods/green-valley" className="text-blue-600 hover:underline">Green Valley</Link> and <Link href="/las-vegas-neighborhoods/henderson" className="text-blue-600 hover:underline">Henderson</Link> have 30+ and 50+ parks respectively. <Link href="/las-vegas-neighborhoods/north-las-vegas" className="text-blue-600 hover:underline">North Las Vegas</Link> and <Link href="/las-vegas-neighborhoods/southwest" className="text-blue-600 hover:underline">Southwest Las Vegas</Link> offer strong value and growth. Read our <Link href="/buyers" className="text-blue-600 hover:underline">Buyers</Link> and <Link href="/sellers" className="text-blue-600 hover:underline">Sellers</Link> pages for strategy, or <Link href="/about" className="text-blue-600 hover:underline">About</Link> and <Link href="/faq" className="text-blue-600 hover:underline">FAQ</Link> for more on working with Dr. Jan Duffy.
                 </p>
                 <h3 className="text-lg font-semibold text-gray-900 mt-6 mb-2">Get Your Home Value or a CMA</h3>
                 <p className="text-gray-700">
@@ -351,8 +349,8 @@ export default function LasVegasNeighborhoodsPage() {
               <h2 className="text-3xl font-bold text-gray-900 mb-6 text-center">Frequently Asked Questions About Las Vegas Neighborhoods</h2>
               <dl className="space-y-4 max-w-3xl mx-auto">
                 <div className="bg-gray-50 rounded-lg border border-gray-200 p-5">
-                  <dt className="text-lg font-semibold text-gray-900 mb-2">Which Las Vegas neighborhood is best for families?</dt>
-                  <dd className="text-gray-700">Green Valley and Henderson are popular for families due to schools, parks, and safety. Summerlin also offers nearby public schools and master-planned amenities. Explore our <Link href="/las-vegas-neighborhoods/green-valley" className="text-blue-600 hover:underline">Green Valley</Link>, <Link href="/las-vegas-neighborhoods/henderson" className="text-blue-600 hover:underline">Henderson</Link>, and <Link href="/las-vegas-neighborhoods/summerlin" className="text-blue-600 hover:underline">Summerlin</Link> pages for details.</dd>
+                  <dt className="text-lg font-semibold text-gray-900 mb-2">Which Las Vegas neighborhoods have the most parks?</dt>
+                  <dd className="text-gray-700">Summerlin has 150+ parks and trails, Henderson has 50+ parks, and Green Valley has 30+ parks. Check school zoning for any address with CCSD. Explore our <Link href="/las-vegas-neighborhoods/green-valley" className="text-blue-600 hover:underline">Green Valley</Link>, <Link href="/las-vegas-neighborhoods/henderson" className="text-blue-600 hover:underline">Henderson</Link>, and <Link href="/las-vegas-neighborhoods/summerlin" className="text-blue-600 hover:underline">Summerlin</Link> pages for details.</dd>
                 </div>
                 <div className="bg-gray-50 rounded-lg border border-gray-200 p-5">
                   <dt className="text-lg font-semibold text-gray-900 mb-2">Where are the luxury and gated communities?</dt>

@@ -7,10 +7,10 @@ import Footer from '@/components/Footer';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = {
-  title: 'Henderson Nevada | Safe Family Community | Real Estate Guide',
+  title: 'Henderson Nevada | Parks, Lake Las Vegas | Real Estate Guide',
   description: 'Explore Henderson, Nevada second-largest city. Learn about neighborhoods, award-winning parks, nearby public schools, living. Expert real estate insights from Dr. Jan Duffy.',
   openGraph: {
-    title: 'Henderson Nevada | Safe Family Community',
+    title: 'Henderson Nevada | Parks, Lake Las Vegas',
     description: 'Discover Henderson, Nevada\'s second-largest city, with parks, trails, and nearby schools.',
   },
 };
@@ -20,7 +20,7 @@ export default function HendersonPage() {
     "@context": "https://schema.org",
     "@type": "Place",
     "name": "Henderson",
-    "description": "Safe, city in Nevada",
+    "description": "Second-largest city in Nevada",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Henderson",
@@ -99,7 +99,7 @@ export default function HendersonPage() {
                   Henderson Nevada
                 </h1>
                 <p className="text-xl md:text-2xl text-blue-100">
-                  Safe, Growing City
+                  Nevada&apos;s Second-Largest City
                 </p>
               </div>
             </div>
@@ -132,7 +132,7 @@ export default function HendersonPage() {
                 <div className="relative h-96 rounded-xl overflow-hidden shadow-xl">
                   <Image
                     src="/images/amenities/amenities001-027-019-4200x2800.jpg"
-                    alt="Well-maintained homes in safe residential neighborhood"
+                    alt="Well-maintained homes in a Henderson residential neighborhood"
                     fill
                     className="object-cover"
                   />
@@ -147,7 +147,7 @@ export default function HendersonPage() {
               <h2 className="text-3xl font-bold text-center mb-12">
                 Henderson by the Numbers
               </h2>
-              <div className="grid md:grid-cols-4 gap-8">
+              <div className="grid md:grid-cols-3 gap-8">
                 <div className="bg-white p-8 rounded-xl shadow-lg text-center">
                   <div className="text-4xl font-bold text-blue-600 mb-2">$475K+</div>
                   <div className="text-gray-700">Average Home Price</div>
@@ -155,10 +155,6 @@ export default function HendersonPage() {
                 <div className="bg-white p-8 rounded-xl shadow-lg text-center">
                   <div className="text-4xl font-bold text-blue-600 mb-2">320K+</div>
                   <div className="text-gray-700">Population</div>
-                </div>
-                <div className="bg-white p-8 rounded-xl shadow-lg text-center">
-                  <div className="text-4xl font-bold text-blue-600 mb-2">#2</div>
-                  <div className="text-gray-700">Safety in Nevada</div>
                 </div>
                 <div className="bg-white p-8 rounded-xl shadow-lg text-center">
                   <div className="text-4xl font-bold text-blue-600 mb-2">50+</div>
@@ -179,7 +175,7 @@ export default function HendersonPage() {
                   { title: 'Crime Data Online', desc: 'Henderson Police publish a searchable crime map' },
                   { title: 'Award-Winning Parks', desc: '50+ parks including world-class facilities' },
                   { title: 'Lake Las Vegas', desc: 'Waterfront living and luxury amenities' },
-                  { title: 'Nearby Public Schools', desc: 'Strong educational system and nearby public schools' },
+                  { title: 'Nearby Public Schools', desc: 'Clark County School District schools; check zoning with CCSD' },
                   { title: 'Corporate Headquarters', desc: 'Thriving business community' },
                   { title: 'Strong Job Market', desc: 'Growing economy and employment opportunities' },
                 ].map((feature, idx) => (
@@ -205,8 +201,8 @@ export default function HendersonPage() {
                   <dd className="text-gray-700">Average home prices in Henderson are around $475K+. For a custom <Link href="/cma" className="text-blue-600 hover:underline">CMA</Link> or <Link href="/home-value" className="text-blue-600 hover:underline">home value estimate</Link>, contact Dr. Jan Duffy.</dd>
                 </div>
                 <div className="bg-white rounded-lg border border-gray-200 p-5 shadow-sm">
-                  <dt className="text-lg font-semibold text-gray-900 mb-2">Is Henderson safe?</dt>
-                  <dd className="text-gray-700">Henderson Police publish a 90-day crime map online.</dd>
+                  <dt className="text-lg font-semibold text-gray-900 mb-2">Where can I see Henderson crime data?</dt>
+                  <dd className="text-gray-700">Crime data is public. See the police department&apos;s crime map.</dd>
                 </div>
                 <div className="bg-white rounded-lg border border-gray-200 p-5 shadow-sm">
                   <dt className="text-lg font-semibold text-gray-900 mb-2">How do I get a home value in Henderson?</dt>
@@ -231,7 +227,7 @@ export default function HendersonPage() {
                 Find Your Home in Henderson
               </h2>
               <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
-                Let me help you explore Henderson homes and find the perfect safe, property.
+                Let me help you explore Henderson homes and find the right property.
               </p>
               <Link
                 href="/contact"

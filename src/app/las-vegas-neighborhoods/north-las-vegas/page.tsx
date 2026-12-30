@@ -66,7 +66,7 @@ export default function NorthLasVegasPage() {
     "mainEntity": [
       { "@type": "Question", "name": "What is North Las Vegas known for?", "acceptedAnswer": { "@type": "Answer", "text": "North Las Vegas is one of the fastest-growing cities in Nevada, known for affordable housing, new construction, and strong value for homebuyers." } },
       { "@type": "Question", "name": "How much do homes cost in North Las Vegas?", "acceptedAnswer": { "@type": "Answer", "text": "Average home prices in North Las Vegas are around $380K+, offering excellent value. For a custom CMA, request one on our CMA page or contact Dr. Jan Duffy." } },
-      { "@type": "Question", "name": "Is North Las Vegas a good place to buy?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. North Las Vegas offers affordable options, new construction, and strong growth potential for families and first-time homebuyers." } },
+      { "@type": "Question", "name": "Is North Las Vegas a good place to buy?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. North Las Vegas offers affordable options, new construction, and strong growth potential for first-time homebuyers." } },
       { "@type": "Question", "name": "How do I get a home value in North Las Vegas?", "acceptedAnswer": { "@type": "Answer", "text": "Use our Home Value or What's Your Home Worth? tools for an estimate. For a custom CMA, request a CMA or contact Dr. Jan Duffy." } },
       { "@type": "Question", "name": "Who can help me buy or sell in North Las Vegas?", "acceptedAnswer": { "@type": "Answer", "text": "Dr. Jan Duffy, REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, specializes in Las Vegas area real estate including North Las Vegas." } },
       { "@type": "Question", "name": "How do I contact Dr. Jan Duffy?", "acceptedAnswer": { "@type": "Answer", "text": "Call (702) 500-1955, use the Book a Free Call button on any page, or visit our Contact page. Dr. Jan Duffy responds within 24 hours." } },
@@ -120,7 +120,7 @@ export default function NorthLasVegasPage() {
                   </p>
                   <p className="text-lg text-gray-700 mb-4">
                     The city has experienced significant economic development and infrastructure improvements, 
-                    making it an attractive destination for families, first-time homebuyers, and investors. 
+                    making it an attractive destination for first-time homebuyers and investors. 
                     North Las Vegas features master-planned communities with modern amenities and amenities.
                   </p>
                   <p className="text-lg text-gray-700">
@@ -206,7 +206,7 @@ export default function NorthLasVegasPage() {
                 </div>
                 <div className="bg-white rounded-lg border border-gray-200 p-5 shadow-sm">
                   <dt className="text-lg font-semibold text-gray-900 mb-2">Is North Las Vegas a good place to buy?</dt>
-                  <dd className="text-gray-700">Yes. North Las Vegas offers affordable options, new construction, and strong growth potential for families and first-time homebuyers. See our <Link href="/buyers" className="text-blue-600 hover:underline">Buyers</Link> page.</dd>
+                  <dd className="text-gray-700">Yes. North Las Vegas offers affordable options, new construction, and strong growth potential for first-time homebuyers. See our <Link href="/buyers" className="text-blue-600 hover:underline">Buyers</Link> page.</dd>
                 </div>
                 <div className="bg-white rounded-lg border border-gray-200 p-5 shadow-sm">
                   <dt className="text-lg font-semibold text-gray-900 mb-2">How do I get a home value in North Las Vegas?</dt>

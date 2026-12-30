@@ -191,7 +191,7 @@ export default function SummerlinPage() {
                   { title: 'Parks & Recreation', desc: 'Over 150 parks, trails, and recreational facilities' },
                   { title: 'Golf Courses', desc: '8 championship golf courses' },
                   { title: 'Shopping & Dining', desc: 'Downtown Summerlin, Tivoli Village, and more' },
-                  { title: 'Schools', desc: 'Top-rated Clark County School District schools' },
+                  { title: 'Schools', desc: 'Clark County School District schools; check zoning with CCSD' },
                   { title: 'Health & Wellness', desc: 'Multiple fitness centers and spas' },
                   { title: 'Cultural Events', desc: 'Summerlin Festival of Arts and other events' },
                 ].map((amenity, idx) => (
@@ -219,7 +219,7 @@ export default function SummerlinPage() {
                 </div>
                 <div className="bg-white rounded-lg border border-gray-200 p-5 shadow-sm">
                   <dt className="text-lg font-semibold text-gray-900 mb-2">Are there nearby public schools in Summerlin?</dt>
-                  <dd className="text-gray-700">Yes. Summerlin is served by top-rated Clark County School District schools and is a popular choice for families. See our <Link href="/buyers" className="text-blue-600 hover:underline">Buyers</Link> page for more on finding a family home.</dd>
+                  <dd className="text-gray-700">Yes. Summerlin is served by Clark County School District schools; check zoning with CCSD. See our <Link href="/buyers" className="text-blue-600 hover:underline">Buyers</Link> page for more.</dd>
                 </div>
                 <div className="bg-white rounded-lg border border-gray-200 p-5 shadow-sm">
                   <dt className="text-lg font-semibold text-gray-900 mb-2">How do I get a home value in Summerlin?</dt>
